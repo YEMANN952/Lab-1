@@ -1,1 +1,2 @@
-print("ET0735 - DevOps is a DCPE module dewdwqed")
+print ("ET0735 - DevOps for AIoT")
+print ("DCPE year-2 CES path only")
